@@ -1,0 +1,138 @@
+/* =============================================================================
+   Green template — ported identity CSS.
+   Scoped under body.Green so it layers cleanly over the shared Base framework
+   and the design-vars tokens. Ported from the legacy Green template's
+   assets/css/custom.css (the template-specific presentation rules); generic
+   Bootstrap/Big framework rules are NOT duplicated here (they come from Base).
+   ============================================================================= */
+
+body.Green {
+    font-family: var(--mw-font-family-sans-serif, Jost, sans-serif);
+}
+
+body.Green .edit.main-content {
+    min-height: 200px;
+}
+
+/* Gallery "cube" image framing (gallery skins) */
+body.Green .cube-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body.Green .cube-wrapper img {
+    position: relative;
+    inset: 0;
+    margin: auto;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+}
+
+@media (min-width: 500px) {
+    body.Green .cube-wrapper {
+        margin-bottom: 15px;
+    }
+}
+
+/* Footer skin link rows */
+body.Green .footer-skin-default ul li a {
+    color: #2b2b2b;
+    padding: 5px 0;
+}
+
+body.Green .footer-skin-link ul,
+body.Green .footer_skin ul {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+    list-style-type: none;
+}
+
+body.Green .footer-skin-link ul li a {
+    padding: 0 10px !important;
+    color: #919191 !important;
+}
+
+body.Green .footer_skin ul li a {
+    padding: 0 10px !important;
+}
+
+/* Shop product grid presentation */
+body.Green .shop-products .product {
+    margin-bottom: 40px;
+}
+
+body.Green .shop-products .product h3 {
+    text-decoration: none;
+    text-align: left;
+    min-height: 45px;
+}
+
+body.Green .shop-products .product .price-holder {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+body.Green .shop-products .product a,
+body.Green .shop-products .product a:hover {
+    text-decoration: none;
+}
+
+body.Green .shop-products .product .image {
+    padding: 15px;
+    position: relative;
+    background-origin: content-box;
+    height: 360px;
+    width: 100%;
+    background-position: center center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+body.Green .shop-products .product:hover .image {
+    border: 1px solid var(--mw-primary-color, #f4a261);
+    box-shadow: 0 0 10px rgba(244, 162, 97, .4);
+}
+
+body.Green .shop-products .product .heading-holder {
+    min-height: 50px;
+}
+
+body.Green .shop-products .product .heading-holder h5 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: #000;
+}
+
+body.Green .shop-products .product .price,
+body.Green .shop-products .product .price-old {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+body.Green .shop-products .product .price {
+    color: var(--mw-primary-color, #f4a261);
+}
+
+body.Green .shop-products .product .price-old,
+body.Green .price-holder .price-old {
+    text-decoration: line-through;
+    color: #b9b9b9;
+    margin-right: 5px;
+}
+
+/* Back-to-top button */
+body.Green #to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 50;
+}
